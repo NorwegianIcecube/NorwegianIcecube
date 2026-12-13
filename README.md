@@ -1,15 +1,15 @@
 # 💫 About Me: 🐧
 Hi, I’m Patrick Karlsen! 🐧 I’m a PhD Research Fellow in machine learning at the [University of Agder](https://www.uia.no/english/about-uia/employees/patrickk/index.html) in Norway.
 
-I study continual learning. When a model gets a new task right, how much did it learn from feedback, and how much did it already know? I build small games to explore that question. In one experiment, I change the labels but keep the hidden rule and the order of examples fixed.
+I study continual learning. How much can a model learn from feedback while it’s solving a task? I’m developing a benchmark to help distinguish what models learn during an interaction from what they already knew.
 
-🎓 For my master’s thesis, I built [CLEM](https://github.com/NorwegianIcecube/clem-cyclic-latent-embedding-meta-learner), a PyTorch model that learns to recognise new image classes from a few examples. As each example arrives, the model updates a single vector while its network weights stay fixed.
+I’m also exploring how to automate research workflows, from running experiments to checking the results.
 
-📄 I co-authored [On The Dangers of Poisoned LLMs In Security Automation](https://arxiv.org/abs/2511.02600) with Even Eilertsen (preprint, 2025).
+🎓 For my master’s thesis, I built a PyTorch model that learns to recognise new image classes from a few examples. Each example updates a single vector while the network weights stay fixed. [CLEM thesis code](https://github.com/NorwegianIcecube/clem-cyclic-latent-embedding-meta-learner)
 
 A little more about me
 
-- 🐧 I’m a [GitHub Campus Expert](https://githubcampus.expert/NorwegianIcecube/) at UiA.
+- 🐧 I’m an alumnus of the [GitHub Campus Experts programme](https://githubcampus.expert/NorwegianIcecube/).
 - 📖 My favourite book is *Other Minds* by Peter Godfrey-Smith. 🐙
 - 🌍 My dream trip is a road trip across Eurasia with friends.
 
